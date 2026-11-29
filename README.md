@@ -25,27 +25,37 @@
 
 ## 👨🏻‍💻 About Me
 
-```yaml
-name: "Md Arif Jahan"
-title: "Full-Stack / Software Engineer"
-location: "Dhaka, Bangladesh"
-focus:
-  - Backend Architecture & API Design
-  - DevOps & Self-Hosted Infrastructure
-  - Complex SQL & Query Optimization
-currently_building: "Enterprise ERP & Reporting Systems 🏢"
-fun_fact: "I enjoy untangling multi-CTE SQL queries more than most people enjoy coffee ☕"
+> I build the parts of business software that people rely on every day. I started with MERN applications; these days I spend most of my time designing **NestJS APIs**, tuning **PostgreSQL** queries, and running the self-hosted infrastructure that serves them.
+
+```sql
+-- What I genuinely enjoy doing at work
+EXPLAIN (ANALYZE, BUFFERS)
+SELECT * FROM enterprise_erp_reports
+WHERE execution_plan IS NOT NULL -- taking apart multi-CTE queries until every millisecond is accounted for;
 ```
 
-I'm a full-stack engineer who has grown from building MERN-stack products into architecting **production backend systems, RBAC/audit infrastructure, and self-hosted deployment pipelines**. Lately I've been deep in PostgreSQL performance tuning, NestJS service design, and running my own Docker Swarm cluster end-to-end — from Traefik routing to zero-downtime deploys.
+---
 
-- 🔭 Currently building an **Enterprise ERP System** (NestJS + Prisma + Drizzle ORM + PostgreSQL) with automated reporting, RBAC, and partitioned audit trails
-- 🛠️ Comfortable across the stack — from React/Next.js frontends to Dockerized, Traefik-routed backend infrastructure
-- 🌱 Sharpening skills in query performance tuning, PostgreSQL partitioning, and system design
-- 💬 Ask me about NestJS architecture, Prisma & Drizzle ORM, complex SQL/CTEs, or self-hosted Docker Swarm setups
-- ⚡ Fun fact: I'd rather refactor one clean inline function than scatter logic across ten tiny helpers
+### 🏗️ Currently Building · Enterprise ERP
 
-<br/>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>📊 Automated Reporting</strong><br /><br />
+      Translating complex business rules into optimized SQL queries that generate accurate reports automatically.
+    </td>
+    <td width="33%" valign="top">
+      <strong>🔐 Access & Auditing</strong><br /><br />
+      Enforcing role-based access control (RBAC) paired with partitioned audit tables to track every state change at scale.
+    </td>
+    <td width="33%" valign="top">
+      <strong>🚀 Zero-Downtime Delivery</strong><br /><br />
+      Operating services on a self-managed Docker Swarm cluster with Traefik routing and seamless rolling updates.
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 🧰 Tech Stack
 <div align="center">
@@ -94,13 +104,26 @@ I'm a full-stack engineer who has grown from building MERN-stack products into a
 </div>
 <br/>
 
-## 📊 GitHub Analytics
+---
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arifjahan88&theme=tokyo-night&hide_border=true" width="95%"/>
-</div>
+### 📈 GitHub Activity & Metrics
 
-<br/>
+<p align="center">
+  <a href="https://github.com/arifjahan88">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=arifjahan88&show_icons=true&bg_color=102A43&title_color=5EEAD4&text_color=E2E8F0&icon_color=5EEAD4&border_color=1E3A5F&border_radius=8" alt="Arif's GitHub Stats" />
+  </a>
+  <a href="https://github.com/arifjahan88">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifjahan88&layout=compact&bg_color=102A43&title_color=5EEAD4&text_color=E2E8F0&border_color=1E3A5F&border_radius=8" alt="Arif's Top Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arifjahan88">
+    <img src="https://streak-stats.demolab.com?user=arifjahan88&background=102A43&border=1E3A5F&border_radius=8&ring=5EEAD4&fire=5EEAD4&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=5EEAD4&sideLabels=94A3B8&dates=94A3B8" alt="Arif's GitHub Streak" />
+  </a>
+</p>
+
+---
 
 ## 🤝 Let's Connect
 
